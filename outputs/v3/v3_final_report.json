@@ -1,0 +1,129 @@
+{
+  "source_linear": "ap48_k350",
+  "wb_gains": {
+    "R": 1.0058,
+    "G": 1.0,
+    "B": 0.9492
+  },
+  "dispersion_correction_2x_px": {
+    "R-G_center_2x": [
+      -0.3641,
+      0.1629
+    ],
+    "B-G_center_2x": [
+      0.2784,
+      -0.1552
+    ],
+    "quads": {
+      "NW": {
+        "R-G": [
+          -0.356,
+          0.156
+        ],
+        "B-G": [
+          0.239,
+          -0.17
+        ]
+      },
+      "NE": {
+        "R-G": [
+          -0.443,
+          0.263
+        ],
+        "B-G": [
+          0.375,
+          -0.257
+        ]
+      },
+      "SW": {
+        "R-G": [
+          -0.397,
+          0.227
+        ],
+        "B-G": [
+          0.294,
+          -0.184
+        ]
+      },
+      "SE": {
+        "R-G": [
+          -0.345,
+          0.077
+        ],
+        "B-G": [
+          0.278,
+          -0.08
+        ]
+      }
+    }
+  },
+  "luma_psf_linear": {
+    "esf_10_90_fwhm_arcsec": 5.841,
+    "esf_p25_p75_arcsec": [
+      5.583,
+      5.841
+    ],
+    "gauss_fwhm_arcsec": 6.443,
+    "gauss_sigma_px": 1.4636,
+    "gauss_rmse": 0.0156,
+    "moffat_fwhm_arcsec": 6.388,
+    "moffat_alpha_px": 9.0994,
+    "moffat_beta": 20.0,
+    "moffat_rmse": 0.0175,
+    "n_rays_lsf": 44
+  },
+  "methods": {
+    "M0_v3_linear": {
+      "esf_fwhm_arcsec": 5.841,
+      "moffat_fwhm_arcsec": 6.367,
+      "interior_grad_mean": 0.2866,
+      "sky_noise_std": 0.0,
+      "hl_max_p995": 1.462
+    },
+    "M1_wiener_moffat": {
+      "esf_fwhm_arcsec": 3.092,
+      "moffat_fwhm_arcsec": 3.919,
+      "interior_grad_mean": 0.4888,
+      "sky_noise_std": 0.0,
+      "hl_max_p995": 1.628
+    },
+    "M2_rl_moffat_18": {
+      "esf_fwhm_arcsec": 3.092,
+      "moffat_fwhm_arcsec": 3.808,
+      "interior_grad_mean": 0.4375,
+      "sky_noise_std": 0.0,
+      "hl_max_p995": 1.5
+    },
+    "M3_rl_moffat_28": {
+      "esf_fwhm_arcsec": 2.405,
+      "moffat_fwhm_arcsec": 3.193,
+      "interior_grad_mean": 0.4859,
+      "sky_noise_std": 0.0,
+      "hl_max_p995": 1.566
+    },
+    "M4_hybrid_balanced": {
+      "esf_fwhm_arcsec": 2.061,
+      "moffat_fwhm_arcsec": 2.975,
+      "interior_grad_mean": 0.6794,
+      "sky_noise_std": 0.0,
+      "hl_max_p995": 1.611
+    },
+    "M5_hybrid_crisp": {
+      "esf_fwhm_arcsec": 11.338,
+      "moffat_fwhm_arcsec": 2.62,
+      "interior_grad_mean": 0.8396,
+      "sky_noise_std": 0.0,
+      "hl_max_p995": 1.742
+    },
+    "M_hero_crisp_clean": {
+      "esf_fwhm_arcsec": 2.405,
+      "moffat_fwhm_arcsec": 2.804,
+      "interior_grad_mean": 0.8133,
+      "sky_noise_std": 0.0,
+      "hl_max_p995": 1.761
+    }
+  },
+  "rayleigh_arcsec": 4.613,
+  "dawes_arcsec": 3.867,
+  "total_s": 49.0
+}

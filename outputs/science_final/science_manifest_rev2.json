@@ -1,0 +1,402 @@
+{
+  "final_product": "d:\\Radio Telescope\\lunar_20261225\\outputs\\science_final\\lunar_science_best_2x.fits",
+  "final_mode": "P0_linear",
+  "selected_linear_stack": "lin_g_t25",
+  "rotation_model_selection": {
+    "n_train_inliers": 29,
+    "n_holdout": 18,
+    "linear_coefs": [
+      1.1676983,
+      -0.0186168
+    ],
+    "quad_coefs": [
+      -0.0444865,
+      1.2040862,
+      -0.017152
+    ],
+    "holdout_rmse_eph_deg": 0.09244,
+    "holdout_rmse_lin_deg": 0.03092,
+    "holdout_rmse_quad_deg": 0.03005,
+    "holdout_max_lin_deg": 0.07612,
+    "holdout_max_quad_deg": 0.06215,
+    "adoption_rule": "Adopt quadratic only if holdout RMSE improves >= 10% over linear",
+    "chosen_model": "linear",
+    "chosen_coefs": [
+      1.1676983154972052,
+      -0.018616835761905013
+    ],
+    "chosen_holdout_rmse_deg": 0.03092,
+    "chosen_limb_rmse_px_1x": 0.146
+  },
+  "linear_stack_ablation": {
+    "lin_g_t10": {
+      "n_frames": 691,
+      "n_early_late": [
+        346,
+        345
+      ],
+      "bg_sub_adu": {
+        "R": 2.71458,
+        "G": 2.85115,
+        "B": 2.7996
+      },
+      "fft_05_05_disk": 0.86,
+      "repro_disk_snr": 64.8,
+      "repro_mare_noise_adu": 0.1079,
+      "repro_mare_snr": 467.8,
+      "repro_sky_noise_adu": 0.0959,
+      "frc_el_cut05_nyq": 0.6308,
+      "frc_el_cut0143_nyq": 0.6981,
+      "frc_el_res05_arcsec": 5.927,
+      "frc_el_res0143_arcsec": 5.356,
+      "metrics": {
+        "esf_10_90_arcsec": 5.841,
+        "moffat_fwhm_arcsec": 6.318,
+        "gauss_fwhm_arcsec": 6.373,
+        "sky_ring_std_adu": 0.4614,
+        "sky_ring_min_adu": -1.6536,
+        "mare_hp_std_adu": 1.385,
+        "mare_signal_to_hp": 36.43,
+        "limb_overshoot_med_pct": 5.31,
+        "limb_overshoot_max_pct": 19.33,
+        "disk_flux_sum": 70126704.0,
+        "neg_pixel_frac_disk": 0.0
+      }
+    },
+    "lin_g_t15": {
+      "n_frames": 1037,
+      "n_early_late": [
+        519,
+        518
+      ],
+      "bg_sub_adu": {
+        "R": 2.76154,
+        "G": 2.90463,
+        "B": 2.85457
+      },
+      "fft_05_05_disk": 0.84,
+      "repro_disk_snr": 70.8,
+      "repro_mare_noise_adu": 0.1153,
+      "repro_mare_snr": 437.4,
+      "repro_sky_noise_adu": 0.1002,
+      "frc_el_cut05_nyq": 0.6404,
+      "frc_el_cut0143_nyq": 0.6981,
+      "frc_el_res05_arcsec": 5.838,
+      "frc_el_res0143_arcsec": 5.356,
+      "metrics": {
+        "esf_10_90_arcsec": 5.841,
+        "moffat_fwhm_arcsec": 6.329,
+        "gauss_fwhm_arcsec": 6.383,
+        "sky_ring_std_adu": 0.4737,
+        "sky_ring_min_adu": -1.634,
+        "mare_hp_std_adu": 1.378,
+        "mare_signal_to_hp": 36.6,
+        "limb_overshoot_med_pct": 5.19,
+        "limb_overshoot_max_pct": 19.29,
+        "disk_flux_sum": 70023568.0,
+        "neg_pixel_frac_disk": 0.0
+      }
+    },
+    "lin_g_t25": {
+      "n_frames": 1729,
+      "n_early_late": [
+        865,
+        864
+      ],
+      "bg_sub_adu": {
+        "R": 2.82842,
+        "G": 2.97213,
+        "B": 2.92165
+      },
+      "fft_05_05_disk": 0.86,
+      "repro_disk_snr": 73.3,
+      "repro_mare_noise_adu": 0.1252,
+      "repro_mare_snr": 402.3,
+      "repro_sky_noise_adu": 0.1041,
+      "frc_el_cut05_nyq": 0.6615,
+      "frc_el_cut0143_nyq": 0.7231,
+      "frc_el_res05_arcsec": 5.651,
+      "frc_el_res0143_arcsec": 5.17,
+      "metrics": {
+        "esf_10_90_arcsec": 5.841,
+        "moffat_fwhm_arcsec": 6.366,
+        "gauss_fwhm_arcsec": 6.421,
+        "sky_ring_std_adu": 0.4923,
+        "sky_ring_min_adu": -1.5439,
+        "mare_hp_std_adu": 1.367,
+        "mare_signal_to_hp": 36.83,
+        "limb_overshoot_med_pct": 5.1,
+        "limb_overshoot_max_pct": 19.23,
+        "disk_flux_sum": 69784848.0,
+        "neg_pixel_frac_disk": 0.0
+      }
+    },
+    "lin_ap48_k350_v3b": {
+      "n_frames": "350/AP across 2666 touched",
+      "bg_sub_adu": {
+        "R": 2.48194,
+        "G": 2.44183,
+        "B": 2.28432
+      },
+      "fft_05_05_disk": 0.82,
+      "metrics": {
+        "esf_10_90_arcsec": 5.841,
+        "moffat_fwhm_arcsec": 6.367,
+        "gauss_fwhm_arcsec": 6.422,
+        "sky_ring_std_adu": 1.3602,
+        "sky_ring_min_adu": -2.4418,
+        "mare_hp_std_adu": 1.407,
+        "mare_signal_to_hp": 35.33,
+        "limb_overshoot_med_pct": 5.82,
+        "limb_overshoot_max_pct": 19.6,
+        "disk_flux_sum": 69595232.0,
+        "neg_pixel_frac_disk": 0.0
+      },
+      "note": "No separate independent half-stack FRC without shared reference; listed for metric cross-check only"
+    }
+  },
+  "conservative_restoration_tests": {
+    "P0_linear": {
+      "metrics": {
+        "esf_10_90_arcsec": 5.841,
+        "moffat_fwhm_arcsec": 6.366,
+        "gauss_fwhm_arcsec": 6.421,
+        "sky_ring_std_adu": 0.4923,
+        "sky_ring_min_adu": -1.5439,
+        "mare_hp_std_adu": 1.367,
+        "mare_signal_to_hp": 36.83,
+        "limb_overshoot_med_pct": 5.1,
+        "limb_overshoot_max_pct": 19.23,
+        "disk_flux_sum": 69784848.0,
+        "neg_pixel_frac_disk": 0.0
+      },
+      "flux_err_pct": 0.0,
+      "repro_mare_noise_adu": 0.1252,
+      "noise_multiplier_vs_linear": 1.0,
+      "frc_el_cut05_nyq": 0.6615,
+      "frc_el_cut0143_nyq": 0.7231,
+      "gates": {
+        "flux_ok": true,
+        "frc_ok": true,
+        "overshoot_ok": true,
+        "noise_ok": true,
+        "sky_ring_ok": true
+      },
+      "all_gates_pass": true
+    },
+    "P1_rl4_mild": {
+      "metrics": {
+        "esf_10_90_arcsec": 4.638,
+        "moffat_fwhm_arcsec": 5.374,
+        "gauss_fwhm_arcsec": 5.43,
+        "sky_ring_std_adu": 0.3774,
+        "sky_ring_min_adu": -0.0,
+        "mare_hp_std_adu": 1.767,
+        "mare_signal_to_hp": 28.41,
+        "limb_overshoot_med_pct": 10.8,
+        "limb_overshoot_max_pct": 21.04,
+        "disk_flux_sum": 69799848.0,
+        "neg_pixel_frac_disk": 0.0
+      },
+      "flux_err_pct": 0.0215,
+      "repro_mare_noise_adu": 0.1422,
+      "noise_multiplier_vs_linear": 1.136,
+      "frc_el_cut05_nyq": 0.9846,
+      "frc_el_cut0143_nyq": 1.0,
+      "gates": {
+        "flux_ok": true,
+        "frc_ok": true,
+        "overshoot_ok": false,
+        "noise_ok": true,
+        "sky_ring_ok": true
+      },
+      "all_gates_pass": false
+    },
+    "P2_rl8_mod": {
+      "metrics": {
+        "esf_10_90_arcsec": 3.779,
+        "moffat_fwhm_arcsec": 4.534,
+        "gauss_fwhm_arcsec": 4.584,
+        "sky_ring_std_adu": 0.3776,
+        "sky_ring_min_adu": -0.0,
+        "mare_hp_std_adu": 2.086,
+        "mare_signal_to_hp": 24.05,
+        "limb_overshoot_med_pct": 14.78,
+        "limb_overshoot_max_pct": 23.4,
+        "disk_flux_sum": 69806424.0,
+        "neg_pixel_frac_disk": 0.0
+      },
+      "flux_err_pct": 0.0309,
+      "repro_mare_noise_adu": 0.1588,
+      "noise_multiplier_vs_linear": 1.268,
+      "frc_el_cut05_nyq": 1.0,
+      "frc_el_cut0143_nyq": 1.0,
+      "gates": {
+        "flux_ok": true,
+        "frc_ok": true,
+        "overshoot_ok": false,
+        "noise_ok": true,
+        "sky_ring_ok": true
+      },
+      "all_gates_pass": false
+    },
+    "P3_wiener_reg": {
+      "metrics": {
+        "esf_10_90_arcsec": 3.436,
+        "moffat_fwhm_arcsec": 4.68,
+        "gauss_fwhm_arcsec": 4.729,
+        "sky_ring_std_adu": 0.3681,
+        "sky_ring_min_adu": 0.0,
+        "mare_hp_std_adu": 2.215,
+        "mare_signal_to_hp": 22.1,
+        "limb_overshoot_med_pct": 11.99,
+        "limb_overshoot_max_pct": 23.57,
+        "disk_flux_sum": 68117008.0,
+        "neg_pixel_frac_disk": 0.0
+      },
+      "flux_err_pct": -2.39,
+      "repro_mare_noise_adu": 0.1685,
+      "noise_multiplier_vs_linear": 1.346,
+      "frc_el_cut05_nyq": 0.6635,
+      "frc_el_cut0143_nyq": 1.0,
+      "gates": {
+        "flux_ok": false,
+        "frc_ok": true,
+        "overshoot_ok": false,
+        "noise_ok": true,
+        "sky_ring_ok": true
+      },
+      "all_gates_pass": false
+    }
+  },
+  "wb_gains_reference_only": {
+    "R": 1.007686,
+    "G": 1.0,
+    "B": 0.946508
+  },
+  "dispersion_shift_2x_px_applied": {
+    "R-G": [
+      -0.3641,
+      0.1629
+    ],
+    "B-G": [
+      0.2784,
+      -0.1552
+    ]
+  },
+  "sky_bg_subtracted_adu": {
+    "R": 2.82842,
+    "G": 2.97213,
+    "B": 2.92165
+  },
+  "software_versions": {
+    "python": "3.10.11",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "cupy": "14.2.0",
+    "astropy": "6.1.7"
+  },
+  "source_checksums_sha256": {
+    "frame_table_csv": "c921107ccbf4e3564aa7b0ee888c0905d7ae3086c12a74dd90c732ac597d614d",
+    "v2_report_json": "8890982e869323e8e71442b8db02dc9709d70853590e7cc99331239abf4fd55b",
+    "frames_used_csv": "7d2ad98ff0d638491eebe6316767c106033142cfc6032487fa28d4966311a506",
+    "final_fits": "8fe3fe0bc685840ea8d64bb73e545f1d62c73461871f13fee7f1b235724202ae"
+  },
+  "limitations": [
+    "No photometric absolute flux calibration (counts are linear RAW8 ADU after bg subtraction).",
+    "No spectral calibration (IRCUT broad RGB lacks 750/950 nm; B/R is qualitative relative contrast only, NOT wt% FeO/TiO2).",
+    "No astrometric WCS plate solve; orientation matches reference frame RAW-002 #6987.",
+    "Residual Alt-Az rotation drift (holdout RMSE ~0.03 deg, max ~0.08 deg) and seeing/libration change across the 10-min RAW-002 span limit early-vs-late cross-epoch correlation.",
+    "Optical diffraction limits (30 mm aperture): Rayleigh 4.61 arcsec (550 nm), Dawes 3.87 arcsec, incoherent OTF cutoff 3.78 arcsec/cyc (550 nm)."
+  ],
+  "elapsed_s": 99.1,
+  "revision": 2,
+  "supersedes_metadata_of": "lunar_science_best_2x.fits",
+  "final_product_rev2": "d:\\Radio Telescope\\lunar_20261225\\outputs\\science_final\\lunar_science_best_2x_rev2.fits",
+  "pixel_data_identical_to_rev1": true,
+  "astropy_verify_warnings_rev2": 0,
+  "ext1_renamed": "ERR -> HALFDIFF (|early_half - late_half| / 2; NOT calibrated 1-sigma)",
+  "rev1_truncated_cards_audit": [
+    {
+      "hdu": "SCI",
+      "keyword": "WB_R",
+      "value_intact": 1.007686,
+      "original_comment": "Optional neutral-disk WB factor for R (not applied)",
+      "truncated_comment_in_rev1": "Optional neutral-disk WB factor for R (not appl"
+    },
+    {
+      "hdu": "SCI",
+      "keyword": "WB_G",
+      "value_intact": 1.0,
+      "original_comment": "Optional neutral-disk WB factor for G (not applied)",
+      "truncated_comment_in_rev1": "Optional neutral-disk WB factor for G (not appl"
+    },
+    {
+      "hdu": "SCI",
+      "keyword": "WB_B",
+      "value_intact": 0.946508,
+      "original_comment": "Optional neutral-disk WB factor for B (not applied)",
+      "truncated_comment_in_rev1": "Optional neutral-disk WB factor for B (not appl"
+    },
+    {
+      "hdu": "ERR",
+      "keyword": "NOTE",
+      "value_intact": "Includes residual rotation drift + seeing + shot noise",
+      "original_comment": "Conservative uncertainty",
+      "truncated_comment_in_rev1": "Conservativ"
+    }
+  ],
+  "halfdiff_measured_facts": {
+    "definition": "|early_half - late_half| / 2 from one chronological split of RAW-002 top 25%",
+    "rgb_core_medians_adu": {
+      "R": 0.8858,
+      "G": 1.0025,
+      "B": 1.2695
+    },
+    "g_sunlit_median_frac_pct": 1.409,
+    "g_pearson_r_with_sci_on_core": 0.5662,
+    "g_sky_ring_med_adu": 0.0638,
+    "quadrants_g": {
+      "NW": {
+        "med_adu": 0.7638,
+        "med_frac_pct": 1.378
+      },
+      "NE": {
+        "med_adu": 1.5306,
+        "med_frac_pct": 1.543
+      },
+      "SW": {
+        "med_adu": 0.845,
+        "med_frac_pct": 1.235
+      },
+      "SE": {
+        "med_adu": 1.0983,
+        "med_frac_pct": 1.408
+      }
+    },
+    "outer_radial_note": "Outside disk, median HALFDIFF_G decreases from 0.269 ADU (r=545..560) to minimum 0.052 ADU (r=640..655), then rises to 0.302 ADU (r=680..695) near the crop edge.",
+    "unverified_hypotheses_for_structure": [
+      "Broad ~1.4% fractional difference stronger in B > G > R (1.27 > 1.00 > 0.89 ADU): consistent with slow transparency/haze/extinction or gain/exposure drift, NOT independently confirmed without a photometric standard.",
+      "Concentric outer minimum/rise near r>=660 px: possibly scattered-light drift and/or rotated frame border coverage differences near crop edges (unverified).",
+      "Thin limb crescent and terminator rim traces: consistent with residual Alt-Az rotation drift (~0.03 deg RMSE, ~0.08 deg max) and/or slow lunar libration over the 10-min span (not separated from each other)."
+    ],
+    "not_captured_by_halfdiff": [
+      "Shared optics, focus, aberrations, and diffraction limits.",
+      "Shared reference frame (RAW-002 #6987) and shared rotation-model bias.",
+      "Shared demosaic/resampling bias (Malvar-He-Cutler + cubic B-spline).",
+      "Shared calibration residuals (per-Bayer pedestal, outer sky ring subtraction, uncalibrated spectral response).",
+      "Single split has only 1 degree of freedom per pixel; for Gaussian noise E[|X|] ~= 0.798 * sigma, not calibrated sigma."
+    ]
+  },
+  "header_card_counts_rev2": {
+    "SCI": 51,
+    "HALFDIFF": 20,
+    "MASK": 11
+  },
+  "checksums_sha256_rev2": {
+    "rev1_fits_untouched": "8fe3fe0bc685840ea8d64bb73e545f1d62c73461871f13fee7f1b235724202ae",
+    "rev2_fits": "210b47c432e52a3eb82b2ecb1fdd32087eb0b231f0993ab7d0a1f9b3c366cc1f",
+    "rev1_manifest_untouched": "8a37fb3981550c4b7f21820078818ae0c9e34227abde0ea1a048e21ebc2a31ef",
+    "frames_used_csv": "7d2ad98ff0d638491eebe6316767c106033142cfc6032487fa28d4966311a506"
+  }
+}
