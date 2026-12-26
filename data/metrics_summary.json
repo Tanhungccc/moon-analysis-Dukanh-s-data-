@@ -1,0 +1,284 @@
+{
+  "n_total": 8889,
+  "n_valid_roi": 8786,
+  "n_raw001_valid": 1541,
+  "n_raw002_valid": 7245,
+  "n_good_trans": 8145,
+  "n_saturated": 62,
+  "disk_mean_g_median": 77.40594999999999,
+  "disk_mean_g_p05_p95": [
+    70.83862500000001,
+    81.704825
+  ],
+  "bg_medians": {
+    "bg_g1": 3.0478,
+    "bg_r": 3.4561,
+    "bg_b": 8.0007,
+    "bg_g2": 3.0495
+  },
+  "read_noise_std_medians": {
+    "std_g1": 0.2131,
+    "std_r": 0.4914,
+    "std_b": 0.0272,
+    "std_g2": 0.2168
+  },
+  "halo_g_medians": {
+    "left": 1.13715,
+    "right": 1.3686
+  },
+  "drift_raw001_px": {
+    "x_span": 27.521999999999935,
+    "y_span": 265.6840000000001
+  },
+  "drift_raw002_px": {
+    "x_span": 27.668000000000006,
+    "y_span": 41.08299999999997
+  },
+  "parallactic_rot_deg": {
+    "raw001": -0.26510276566887114,
+    "raw002": -1.3068622405133539,
+    "total": -1.6058462836902407
+  },
+  "seeing_raw002_axes": [
+    {
+      "axis_deg": 0,
+      "med_grad_a": 59.507,
+      "med_grad_b": 21.457,
+      "diam_resid_mad_arcsec": 5.774259329166777,
+      "diam_resid_std_arcsec": 7.496836339461443,
+      "r0_cm_est": 1.4773160223221462,
+      "seeing_fwhm_arcsec_est": 7.525588898198624
+    },
+    {
+      "axis_deg": 90,
+      "med_grad_a": 45.262,
+      "med_grad_b": 14.797,
+      "diam_resid_mad_arcsec": 20.335473652012517,
+      "diam_resid_std_arcsec": 38.068244643576165,
+      "r0_cm_est": 0.3261097614592153,
+      "seeing_fwhm_arcsec_est": 34.09181315815632
+    },
+    {
+      "axis_deg": 135,
+      "med_grad_a": 71.604,
+      "med_grad_b": 26.906,
+      "diam_resid_mad_arcsec": 11.178336743232002,
+      "diam_resid_std_arcsec": 13.587098360660951,
+      "r0_cm_est": 0.6686769048147334,
+      "seeing_fwhm_arcsec_est": 16.626375124767925
+    }
+  ],
+  "seeing_raw001_axes": [
+    {
+      "axis_deg": 0,
+      "med_grad_a": 57.274,
+      "med_grad_b": 22.667,
+      "diam_resid_mad_arcsec": 7.351715462635985,
+      "diam_resid_std_arcsec": 8.822111234957,
+      "r0_cm_est": 1.1056114346200785,
+      "seeing_fwhm_arcsec_est": 10.055678431490591
+    },
+    {
+      "axis_deg": 90,
+      "med_grad_a": 42.459999999999994,
+      "med_grad_b": 18.249000000000002,
+      "diam_resid_mad_arcsec": 23.876345916601455,
+      "diam_resid_std_arcsec": 37.1871634602793,
+      "r0_cm_est": 0.26897227415709024,
+      "seeing_fwhm_arcsec_est": 41.33389990310057
+    },
+    {
+      "axis_deg": 135,
+      "med_grad_a": 65.523,
+      "med_grad_b": 25.741500000000002,
+      "diam_resid_mad_arcsec": 1.9843009829762692,
+      "diam_resid_std_arcsec": 4.758223085343082,
+      "r0_cm_est": 5.322796867463581,
+      "seeing_fwhm_arcsec_est": 2.0886900878515564
+    }
+  ],
+  "sky_max_outliers_top10": [
+    {
+      "global_idx": 1316,
+      "video_id": 1,
+      "frame_idx": 1316,
+      "t_rel_s": 101.243,
+      "excess_adu": 240,
+      "x": 282,
+      "y": 1072,
+      "cnt_gt20": 1921
+    },
+    {
+      "global_idx": 1315,
+      "video_id": 1,
+      "frame_idx": 1315,
+      "t_rel_s": 101.166,
+      "excess_adu": 238,
+      "x": 282,
+      "y": 1071,
+      "cnt_gt20": 2104
+    },
+    {
+      "global_idx": 1365,
+      "video_id": 1,
+      "frame_idx": 1365,
+      "t_rel_s": 105.012,
+      "excess_adu": 234,
+      "x": 286,
+      "y": 1059,
+      "cnt_gt20": 1814
+    },
+    {
+      "global_idx": 1317,
+      "video_id": 1,
+      "frame_idx": 1317,
+      "t_rel_s": 101.319,
+      "excess_adu": 234,
+      "x": 274,
+      "y": 1055,
+      "cnt_gt20": 1322
+    },
+    {
+      "global_idx": 1366,
+      "video_id": 1,
+      "frame_idx": 1366,
+      "t_rel_s": 105.089,
+      "excess_adu": 232,
+      "x": 288,
+      "y": 1060,
+      "cnt_gt20": 1989
+    },
+    {
+      "global_idx": 1314,
+      "video_id": 1,
+      "frame_idx": 1314,
+      "t_rel_s": 101.089,
+      "excess_adu": 213,
+      "x": 282,
+      "y": 1069,
+      "cnt_gt20": 1962
+    },
+    {
+      "global_idx": 1367,
+      "video_id": 1,
+      "frame_idx": 1367,
+      "t_rel_s": 105.166,
+      "excess_adu": 207,
+      "x": 288,
+      "y": 1059,
+      "cnt_gt20": 1940
+    },
+    {
+      "global_idx": 1313,
+      "video_id": 1,
+      "frame_idx": 1313,
+      "t_rel_s": 101.012,
+      "excess_adu": 198,
+      "x": 282,
+      "y": 1071,
+      "cnt_gt20": 1848
+    },
+    {
+      "global_idx": 1368,
+      "video_id": 1,
+      "frame_idx": 1368,
+      "t_rel_s": 105.243,
+      "excess_adu": 194,
+      "x": 288,
+      "y": 1058,
+      "cnt_gt20": 1813
+    },
+    {
+      "global_idx": 1318,
+      "video_id": 1,
+      "frame_idx": 1318,
+      "t_rel_s": 101.396,
+      "excess_adu": 190,
+      "x": 263,
+      "y": 991,
+      "cnt_gt20": 1143
+    }
+  ],
+  "top_10_sharpest_frames": [
+    {
+      "global_idx": 6987,
+      "video_id": 2,
+      "frame_idx": 5343,
+      "q_score": 0.996,
+      "tenengrad_g": 3411.4,
+      "hf_ratio_g": 0.3521
+    },
+    {
+      "global_idx": 6989,
+      "video_id": 2,
+      "frame_idx": 5345,
+      "q_score": 0.994,
+      "tenengrad_g": 3421.95,
+      "hf_ratio_g": 0.352
+    },
+    {
+      "global_idx": 6990,
+      "video_id": 2,
+      "frame_idx": 5346,
+      "q_score": 0.9921,
+      "tenengrad_g": 3426.63,
+      "hf_ratio_g": 0.3517
+    },
+    {
+      "global_idx": 6851,
+      "video_id": 2,
+      "frame_idx": 5207,
+      "q_score": 0.9919,
+      "tenengrad_g": 3389.12,
+      "hf_ratio_g": 0.3519
+    },
+    {
+      "global_idx": 6988,
+      "video_id": 2,
+      "frame_idx": 5344,
+      "q_score": 0.9897,
+      "tenengrad_g": 3417.52,
+      "hf_ratio_g": 0.3517
+    },
+    {
+      "global_idx": 6994,
+      "video_id": 2,
+      "frame_idx": 5350,
+      "q_score": 0.9874,
+      "tenengrad_g": 3391.83,
+      "hf_ratio_g": 0.3512
+    },
+    {
+      "global_idx": 6779,
+      "video_id": 2,
+      "frame_idx": 5135,
+      "q_score": 0.9851,
+      "tenengrad_g": 3352.82,
+      "hf_ratio_g": 0.3525
+    },
+    {
+      "global_idx": 6950,
+      "video_id": 2,
+      "frame_idx": 5306,
+      "q_score": 0.9846,
+      "tenengrad_g": 3405.71,
+      "hf_ratio_g": 0.3511
+    },
+    {
+      "global_idx": 6927,
+      "video_id": 2,
+      "frame_idx": 5283,
+      "q_score": 0.9841,
+      "tenengrad_g": 3407.27,
+      "hf_ratio_g": 0.3514
+    },
+    {
+      "global_idx": 7003,
+      "video_id": 2,
+      "frame_idx": 5359,
+      "q_score": 0.9817,
+      "tenengrad_g": 3389.99,
+      "hf_ratio_g": 0.3509
+    }
+  ]
+}

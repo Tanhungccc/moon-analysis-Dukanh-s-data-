@@ -1,0 +1,21 @@
+# Raw & large binary data (stored on Google Drive / local D:\tmp)
+*.avi
+*.ser
+*.bin
+*.zip
+*.mp4
+*.mov
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+
+# Rust build artifacts
+lunar_core/target/
+target/
+
+# OS / editor
+.DS_Store
+Thumbs.db
